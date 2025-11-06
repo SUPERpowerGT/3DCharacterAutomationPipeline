@@ -1,0 +1,16 @@
+# Ignore virtual environment
+venv/
+
+# Ignore output folders
+outputs/
+uploads/
+
+# Optional: ignore temporary or cache files
+__pycache__/
+*.log
+*.tmp
+*.blend1
+*.blend@
+*.blend~
+*.bak
+.DS_Store
